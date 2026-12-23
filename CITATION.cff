@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "Scoring trauma-related language in Indonesian reflective texts: annotations, five-fold results, and code"
+authors:
+  - family-names: Kumala
+    given-names: Bella Akhbiguel Seftia
+    orcid: "https://orcid.org/0009-0002-6109-7232"
+    affiliation: "Universitas Hasanuddin"
+  - family-names: Zainuddin
+    given-names: Zahir
+    orcid: "https://orcid.org/0000-0002-3585-9726"
+    affiliation: "Universitas Hasanuddin"
+license: MIT
+repository-code: "https://github.com/bellakhbiguell/tir-bert-svr-indonesian"
+keywords:
+  - Indonesian language
+  - text analysis
+  - annotator reliability
+  - transformer
+date-released: 2026-12-23
