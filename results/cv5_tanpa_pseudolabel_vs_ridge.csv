@@ -1,0 +1,4 @@
+perbandingan,MAE_model,MAE_ridge,dMAE,lo,hi,p_wilcoxon,p_holm,jumlah_perbandingan_dikoreksi
+Transformer tanpa PL vs ridge,0.183605,0.190957,0.007352,0.004021,0.010566,4.5e-05,9e-05,3
+Hybrid tanpa PL vs ridge,0.185382,0.190957,0.005575,0.002452,0.00858,0.001161,0.001161,3
+"Transformer dengan PL vs ridge (cek, harus ~0,0089)",0.182057,0.190957,0.008901,0.006239,0.011415,0.0,0.0,3

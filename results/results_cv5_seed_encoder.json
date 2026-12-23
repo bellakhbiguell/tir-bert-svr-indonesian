@@ -1,0 +1,148 @@
+{
+  "putaran": [
+    "indobert-base-p1_seed42",
+    "indobert-base-p1_seed43",
+    "indobert-base-p1_seed44"
+  ],
+  "metrik": [
+    {
+      "putaran": "indobert-base-p1_seed42",
+      "model": "BERT-only",
+      "MAE": 0.18206,
+      "MSE": 0.05107,
+      "Pearson_r": 0.46405,
+      "F1_weighted": 0.87388,
+      "F1_macro": 0.86953,
+      "AUC_mean": 0.73856,
+      "Dom_argmax": 0.38869,
+      "Dom_tie": 0.59313
+    },
+    {
+      "putaran": "indobert-base-p1_seed42",
+      "model": "Hybrid-C",
+      "MAE": 0.18255,
+      "MSE": 0.05103,
+      "Pearson_r": 0.46595,
+      "F1_weighted": 0.87465,
+      "F1_macro": 0.8703,
+      "AUC_mean": 0.73901,
+      "Dom_argmax": 0.38617,
+      "Dom_tie": 0.59162
+    },
+    {
+      "putaran": "indobert-base-p1_seed43",
+      "model": "BERT-only",
+      "MAE": 0.18254,
+      "MSE": 0.05158,
+      "Pearson_r": 0.46321,
+      "F1_weighted": 0.87405,
+      "F1_macro": 0.86963,
+      "AUC_mean": 0.73493,
+      "Dom_argmax": 0.41747,
+      "Dom_tie": 0.61232
+    },
+    {
+      "putaran": "indobert-base-p1_seed43",
+      "model": "Hybrid-C",
+      "MAE": 0.18256,
+      "MSE": 0.05148,
+      "Pearson_r": 0.46463,
+      "F1_weighted": 0.87467,
+      "F1_macro": 0.8704,
+      "AUC_mean": 0.73554,
+      "Dom_argmax": 0.41545,
+      "Dom_tie": 0.6103
+    },
+    {
+      "putaran": "indobert-base-p1_seed44",
+      "model": "BERT-only",
+      "MAE": 0.18171,
+      "MSE": 0.05134,
+      "Pearson_r": 0.47265,
+      "F1_weighted": 0.87075,
+      "F1_macro": 0.86646,
+      "AUC_mean": 0.74118,
+      "Dom_argmax": 0.41696,
+      "Dom_tie": 0.61232
+    },
+    {
+      "putaran": "indobert-base-p1_seed44",
+      "model": "Hybrid-C",
+      "MAE": 0.18213,
+      "MSE": 0.05114,
+      "Pearson_r": 0.47254,
+      "F1_weighted": 0.87138,
+      "F1_macro": 0.86705,
+      "AUC_mean": 0.7404,
+      "Dom_argmax": 0.40989,
+      "Dom_tie": 0.60727
+    }
+  ],
+  "uji": [
+    {
+      "kandidat": "indobert-base-p1_seed42: Hybrid-C",
+      "acuan": "indobert-base-p1_seed42: BERT-only",
+      "dMAE": -0.0005,
+      "dMAE_lo": -0.00092,
+      "dMAE_hi": -9e-05,
+      "p_wilcoxon": 0.29396,
+      "dF1w": 0.00077,
+      "dF1w_lo": -0.00034,
+      "dF1w_hi": 0.00185,
+      "p_holm": 1.0,
+      "kesimpulan": "SETARA (tidak ada bukti beda)"
+    },
+    {
+      "kandidat": "indobert-base-p1_seed43: Hybrid-C",
+      "acuan": "indobert-base-p1_seed43: BERT-only",
+      "dMAE": -2e-05,
+      "dMAE_lo": -0.00011,
+      "dMAE_hi": 7e-05,
+      "p_wilcoxon": 0.85836,
+      "dF1w": 0.00062,
+      "dF1w_lo": -0.00067,
+      "dF1w_hi": 0.00193,
+      "p_holm": 1.0,
+      "kesimpulan": "SETARA (tidak ada bukti beda)"
+    },
+    {
+      "kandidat": "indobert-base-p1_seed44: Hybrid-C",
+      "acuan": "indobert-base-p1_seed44: BERT-only",
+      "dMAE": -0.00042,
+      "dMAE_lo": -0.0009,
+      "dMAE_hi": 4e-05,
+      "p_wilcoxon": 0.21284,
+      "dF1w": 0.00063,
+      "dF1w_lo": -0.0004,
+      "dF1w_hi": 0.00172,
+      "p_holm": 1.0,
+      "kesimpulan": "SETARA (tidak ada bukti beda)"
+    },
+    {
+      "kandidat": "indobert-base-p1_seed43: BERT-only",
+      "acuan": "indobert-base-p1_seed42: BERT-only",
+      "dMAE": -0.00048,
+      "dMAE_lo": -0.00169,
+      "dMAE_hi": 0.00075,
+      "p_wilcoxon": 0.52977,
+      "dF1w": 0.00016,
+      "dF1w_lo": -0.0026,
+      "dF1w_hi": 0.00293,
+      "p_holm": 1.0,
+      "kesimpulan": "SETARA (tidak ada bukti beda)"
+    },
+    {
+      "kandidat": "indobert-base-p1_seed44: BERT-only",
+      "acuan": "indobert-base-p1_seed42: BERT-only",
+      "dMAE": 0.00035,
+      "dMAE_lo": -0.00091,
+      "dMAE_hi": 0.00163,
+      "p_wilcoxon": 0.2016,
+      "dF1w": -0.00314,
+      "dF1w_lo": -0.00607,
+      "dF1w_hi": -0.00023,
+      "p_holm": 1.0,
+      "kesimpulan": "SETARA (tidak ada bukti beda)"
+    }
+  ]
+}

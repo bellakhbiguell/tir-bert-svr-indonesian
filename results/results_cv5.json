@@ -1,0 +1,227 @@
+{
+  "protokol": {
+    "n_folds": 5,
+    "epochs": 6,
+    "seed": 42,
+    "smoke": false,
+    "inner_val_frac": 0.08,
+    "ukuran_utama": "MAE rata-rata 4 kategori; keputusan: CI95 bootstrap tidak memuat 0 dan p Holm < 0,05",
+    "catatan": "seluruh gold 1981 dinilai out-of-fold; set uji 271 lama tidak dipakai untuk keputusan"
+  },
+  "n_oof": 1981,
+  "metrik": [
+    {
+      "Model": "BERT-only",
+      "MAE": 0.18206,
+      "MSE": 0.05107,
+      "Pearson_r": 0.46405,
+      "F1_weighted": 0.87388,
+      "F1_macro": 0.86953,
+      "AUC_mean": 0.73856,
+      "Dom_argmax": 0.38869,
+      "Dom_tie": 0.59313
+    },
+    {
+      "Model": "Hybrid-C",
+      "MAE": 0.18255,
+      "MSE": 0.05103,
+      "Pearson_r": 0.46595,
+      "F1_weighted": 0.87465,
+      "F1_macro": 0.8703,
+      "AUC_mean": 0.73901,
+      "Dom_argmax": 0.38617,
+      "Dom_tie": 0.59162
+    },
+    {
+      "Model": "TFIDF-Ridge",
+      "MAE": 0.19223,
+      "MSE": 0.05492,
+      "Pearson_r": 0.42515,
+      "F1_weighted": 0.86743,
+      "F1_macro": 0.86261,
+      "AUC_mean": 0.71301,
+      "Dom_argmax": 0.35083,
+      "Dom_tie": 0.5679
+    },
+    {
+      "Model": "TFIDF-LinearSVR",
+      "MAE": 0.19623,
+      "MSE": 0.06041,
+      "Pearson_r": 0.39155,
+      "F1_weighted": 0.86472,
+      "F1_macro": 0.86018,
+      "AUC_mean": 0.69285,
+      "Dom_argmax": 0.40232,
+      "Dom_tie": 0.57597
+    },
+    {
+      "Model": "TFIDF-LogReg",
+      "MAE": 0.21716,
+      "MSE": 0.07902,
+      "Pearson_r": 0.31614,
+      "F1_weighted": 0.86553,
+      "F1_macro": 0.86051,
+      "AUC_mean": 0.67903,
+      "Dom_argmax": 0.3261,
+      "Dom_tie": 0.53306
+    },
+    {
+      "Model": "Mean-train",
+      "MAE": 0.22706,
+      "MSE": 0.07378,
+      "Pearson_r": -0.02359,
+      "F1_weighted": 0.87415,
+      "F1_macro": 0.86954,
+      "AUC_mean": 0.49891,
+      "Dom_argmax": 0.24281,
+      "Dom_tie": 0.47855
+    }
+  ],
+  "uji_berpasangan": [
+    {
+      "kandidat": "Hybrid-C",
+      "acuan": "BERT-only",
+      "dMAE": -0.0005,
+      "dMAE_lo": -0.00092,
+      "dMAE_hi": -9e-05,
+      "p_wilcoxon": 0.29396,
+      "dF1w": 0.00077,
+      "dF1w_lo": -0.00034,
+      "dF1w_hi": 0.00185,
+      "p_holm": 0.29396,
+      "kesimpulan": "SETARA (tidak ada bukti beda)"
+    },
+    {
+      "kandidat": "BERT-only",
+      "acuan": "TFIDF-Ridge",
+      "dMAE": 0.01017,
+      "dMAE_lo": 0.00783,
+      "dMAE_hi": 0.01247,
+      "p_wilcoxon": 0.0,
+      "dF1w": 0.00645,
+      "dF1w_lo": 0.00311,
+      "dF1w_hi": 0.01006,
+      "p_holm": 0.0,
+      "kesimpulan": "kandidat LEBIH BAIK (signifikan)"
+    },
+    {
+      "kandidat": "Hybrid-C",
+      "acuan": "TFIDF-Ridge",
+      "dMAE": 0.00968,
+      "dMAE_lo": 0.00739,
+      "dMAE_hi": 0.01188,
+      "p_wilcoxon": 0.0,
+      "dF1w": 0.00722,
+      "dF1w_lo": 0.00378,
+      "dF1w_hi": 0.01078,
+      "p_holm": 0.0,
+      "kesimpulan": "kandidat LEBIH BAIK (signifikan)"
+    },
+    {
+      "kandidat": "BERT-only",
+      "acuan": "TFIDF-LinearSVR",
+      "dMAE": 0.01417,
+      "dMAE_lo": 0.01101,
+      "dMAE_hi": 0.01716,
+      "p_wilcoxon": 0.0,
+      "dF1w": 0.00917,
+      "dF1w_lo": 0.0052,
+      "dF1w_hi": 0.01318,
+      "p_holm": 0.0,
+      "kesimpulan": "kandidat LEBIH BAIK (signifikan)"
+    },
+    {
+      "kandidat": "BERT-only",
+      "acuan": "TFIDF-LogReg",
+      "dMAE": 0.0351,
+      "dMAE_lo": 0.03136,
+      "dMAE_hi": 0.03888,
+      "p_wilcoxon": 0.0,
+      "dF1w": 0.00835,
+      "dF1w_lo": 0.00457,
+      "dF1w_hi": 0.01221,
+      "p_holm": 0.0,
+      "kesimpulan": "kandidat LEBIH BAIK (signifikan)"
+    },
+    {
+      "kandidat": "BERT-only",
+      "acuan": "Mean-train",
+      "dMAE": 0.045,
+      "dMAE_lo": 0.04149,
+      "dMAE_hi": 0.04855,
+      "p_wilcoxon": 0.0,
+      "dF1w": -0.00026,
+      "dF1w_lo": -0.00342,
+      "dF1w_hi": 0.00282,
+      "p_holm": 0.0,
+      "kesimpulan": "kandidat LEBIH BAIK (signifikan)"
+    }
+  ],
+  "icc_rata_rata": [
+    {
+      "model": "BERT-only",
+      "ICC_psikolog_s1_vs_s2": 0.2969,
+      "ICC_model_vs_s1": 0.385,
+      "ICC_model_vs_s2": 0.2113
+    },
+    {
+      "model": "Hybrid-C",
+      "ICC_psikolog_s1_vs_s2": 0.2969,
+      "ICC_model_vs_s1": 0.3896,
+      "ICC_model_vs_s2": 0.2186
+    },
+    {
+      "model": "TFIDF-Ridge",
+      "ICC_psikolog_s1_vs_s2": 0.2969,
+      "ICC_model_vs_s1": 0.3391,
+      "ICC_model_vs_s2": 0.1773
+    }
+  ],
+  "lipatan": [
+    {
+      "fold": 0,
+      "n_train": 5196,
+      "n_val": 127,
+      "n_test": 397,
+      "bert_best_epoch": 6,
+      "bert_val_MAE": 0.18318380697623013,
+      "w_bert": 1.0
+    },
+    {
+      "fold": 1,
+      "n_train": 5198,
+      "n_val": 127,
+      "n_test": 395,
+      "bert_best_epoch": 2,
+      "bert_val_MAE": 0.1821448542705671,
+      "w_bert": 0.9500000000000001
+    },
+    {
+      "fold": 2,
+      "n_train": 5198,
+      "n_val": 127,
+      "n_test": 397,
+      "bert_best_epoch": 3,
+      "bert_val_MAE": 0.17945708708734964,
+      "w_bert": 0.9500000000000001
+    },
+    {
+      "fold": 3,
+      "n_train": 5197,
+      "n_val": 127,
+      "n_test": 396,
+      "bert_best_epoch": 5,
+      "bert_val_MAE": 0.1756745531099049,
+      "w_bert": 1.0
+    },
+    {
+      "fold": 4,
+      "n_train": 5199,
+      "n_val": 127,
+      "n_test": 396,
+      "bert_best_epoch": 4,
+      "bert_val_MAE": 0.18527856818216992,
+      "w_bert": 0.45
+    }
+  ]
+}

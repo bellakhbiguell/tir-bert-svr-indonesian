@@ -1,0 +1,93 @@
+{
+  "metrik": [
+    {
+      "data_latih": "dengan pseudo-label (utama)",
+      "model": "BERT-only",
+      "MAE": 0.18206,
+      "MSE": 0.05107,
+      "Pearson_r": 0.46405,
+      "F1_weighted": 0.87388,
+      "F1_macro": 0.86953,
+      "AUC_mean": 0.73856,
+      "Dom_argmax": 0.38869,
+      "Dom_tie": 0.59313
+    },
+    {
+      "data_latih": "dengan pseudo-label (utama)",
+      "model": "Hybrid-C",
+      "MAE": 0.18255,
+      "MSE": 0.05103,
+      "Pearson_r": 0.46595,
+      "F1_weighted": 0.87465,
+      "F1_macro": 0.8703,
+      "AUC_mean": 0.73901,
+      "Dom_argmax": 0.38617,
+      "Dom_tie": 0.59162
+    },
+    {
+      "data_latih": "tanpa pseudo-label",
+      "model": "BERT-only",
+      "MAE": 0.18361,
+      "MSE": 0.05481,
+      "Pearson_r": 0.48339,
+      "F1_weighted": 0.86516,
+      "F1_macro": 0.86059,
+      "AUC_mean": 0.76331,
+      "Dom_argmax": 0.43513,
+      "Dom_tie": 0.59616
+    },
+    {
+      "data_latih": "tanpa pseudo-label",
+      "model": "Hybrid-C",
+      "MAE": 0.18538,
+      "MSE": 0.05403,
+      "Pearson_r": 0.47458,
+      "F1_weighted": 0.86746,
+      "F1_macro": 0.86276,
+      "AUC_mean": 0.75674,
+      "Dom_argmax": 0.41393,
+      "Dom_tie": 0.59515
+    }
+  ],
+  "uji": [
+    {
+      "model": "BERT-only",
+      "perbandingan": "tanpa PL vs dengan PL",
+      "dMAE": -0.00155,
+      "dMAE_lo": -0.00359,
+      "dMAE_hi": 0.00051,
+      "p_wilcoxon": 0.33025,
+      "dF1w": -0.00873,
+      "dF1w_lo": -0.01281,
+      "dF1w_hi": -0.00451,
+      "p_holm": 0.33025,
+      "jumlah_perbandingan_dikoreksi": 3
+    },
+    {
+      "model": "Hybrid-C",
+      "perbandingan": "tanpa PL vs dengan PL",
+      "dMAE": -0.00283,
+      "dMAE_lo": -0.00489,
+      "dMAE_hi": -0.00077,
+      "p_wilcoxon": 0.00112,
+      "dF1w": -0.00719,
+      "dF1w_lo": -0.01094,
+      "dF1w_hi": -0.00362,
+      "p_holm": 0.00337,
+      "jumlah_perbandingan_dikoreksi": 3
+    },
+    {
+      "model": "tanpa PL",
+      "perbandingan": "transformer vs hybrid (positif = transformer lebih baik)",
+      "dMAE": 0.00178,
+      "dMAE_lo": 0.00049,
+      "dMAE_hi": 0.00306,
+      "p_wilcoxon": 0.00871,
+      "dF1w": -0.0023,
+      "dF1w_lo": -0.00508,
+      "dF1w_hi": 0.00028,
+      "p_holm": 0.01743,
+      "jumlah_perbandingan_dikoreksi": 3
+    }
+  ]
+}
